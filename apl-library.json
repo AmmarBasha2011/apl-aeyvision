@@ -1,0 +1,20 @@
+{
+  "name": "aeyvision",
+  "package": "aeyvision-cloud",
+  "version": "1.0.0",
+  "title": "مكتبة aeyvision للغة APL",
+  "description": "مكتبة aeyvision للغة APL. كلمات عربية للغة APL تلف حزمة aeyvision.",
+  "entry": "aeyvision_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aeyvision-cloud"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aeyvision"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aeyvision"
+}
