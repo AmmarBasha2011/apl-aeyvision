@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة aeyvision للغة APL
 
 مكتبة aeyvision للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aeyvision`.
